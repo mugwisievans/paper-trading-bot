@@ -1,0 +1,32 @@
+
+== FULL watchlist (11) | IN-SAMPLE 2018-11→2023-11 | no halt ==
+strategy             total    CAGR   maxDD  Sharpe  trips invested
+EQUAL-WT HOLD        +383%  +37.0%     62%    1.03      0     100%  (no fees)
+factor 0.35/0        +671%  +50.5%     41%    1.44    146      88%  (20% halt would fire 2019-07-16)
+factor 0.2/-0.2      +616%  +48.2%     48%    1.26    118      92%  (20% halt would fire 2019-07-16)
+sma 20/50            +609%  +48.0%     47%    1.23    106      94%  (20% halt would fire 2020-02-27)
+trend200 ±2%         +268%  +29.8%     35%    1.01     43      92%  (20% halt would fire 2020-03-12)
+
+== FULL watchlist (11) | OUT-OF-SAMPLE 2023-11→2026-11 | no halt ==
+strategy             total    CAGR   maxDD  Sharpe  trips invested
+EQUAL-WT HOLD         +93%  +24.6%     30%    1.04      0     100%  (no fees)
+factor 0.35/0         +44%  +13.0%     18%    0.70    109      98%
+factor 0.2/-0.2       +97%  +25.3%     22%    1.03     59      98%  (20% halt would fire 2024-08-05)
+sma 20/50             +56%  +16.1%     21%    0.78     63     100%  (20% halt would fire 2024-08-05)
+trend200 ±2%          +56%  +15.9%     24%    0.79     24     100%  (20% halt would fire 2024-08-05)
+
+== CORE (SPY QQQ GLD BTC) | IN-SAMPLE 2018-11→2023-11 | no halt ==
+strategy             total    CAGR   maxDD  Sharpe  trips invested
+EQUAL-WT HOLD        +188%  +23.5%     57%    0.80      0     100%  (no fees)
+factor 0.35/0        +199%  +24.5%     24%    1.20    112      78%  (20% halt would fire 2019-10-01)
+factor 0.2/-0.2      +265%  +29.6%     27%    1.34     83      89%  (20% halt would fire 2022-09-13)
+sma 20/50            +175%  +22.4%     31%    1.11     55      89%  (20% halt would fire 2022-08-22)
+trend200 ±2%         +158%  +20.9%     36%    0.99     24      87%  (20% halt would fire 2020-03-12)
+
+== CORE (SPY QQQ GLD BTC) | OUT-OF-SAMPLE 2023-11→2026-11 | no halt ==
+strategy             total    CAGR   maxDD  Sharpe  trips invested
+EQUAL-WT HOLD         +89%  +23.7%     18%    1.11      0     100%  (no fees)
+factor 0.35/0         +46%  +13.5%     10%    1.08     87      96%
+factor 0.2/-0.2       +61%  +17.2%     13%    1.23     51      97%
+sma 20/50             +61%  +17.2%     14%    1.23     34      99%
+trend200 ±2%          +74%  +20.4%     12%    1.25     13     100%

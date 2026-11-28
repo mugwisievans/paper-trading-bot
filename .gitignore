@@ -1,0 +1,19 @@
+# secrets and local settings
+secrets.toml
+.env
+# runtime data, never committed
+data/
+state/
+*.sqlite
+*.db
+*.log
+teamnews.csv
+reports/brief*
+reports/*fills.csv
+# python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+# scratch notes
+.scratch/

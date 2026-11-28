@@ -1,0 +1,31 @@
+# Trading Bot — simulation config. No real money, no API keys.
+
+[account]
+starting_cash = 50.0        # US$ of fake money
+fee_rate = 0.001            # 0.1% per side (conservative; Alpaca stocks are $0, crypto ~0–0.4%)
+slippage_bps = 10           # 0.10% worse than quoted price on every fill
+min_order = 1.0             # smallest order in US$ (fractional shares/coins assumed)
+
+[risk]
+max_position_pct = 0.25     # no single holding above 25% of equity at entry
+max_daily_loss_pct = 0.05   # equity down >=5% since last run -> no new buys this run
+max_drawdown_pct = 0.30     # equity >=30% below its peak -> sell everything and halt (see docs/promotion-gates.md)
+
+[watchlist]
+# Traded: the core four (chosen 2026-11-12, see experiments/compare_strategies.out.txt).
+symbols = ["SPY", "QQQ", "GLD", "BTC-USD"]
+# Watch-only: scored and explained in the brief, never traded.
+watch_only = ["AAPL", "MSFT", "NVDA", "AMZN", "GOOGL", "TSLA", "ETH-USD"]
+
+[strategy]
+name = "factor"             # "factor" (multi-factor score) or "sma" (20/50 crossover placeholder)
+buy_threshold = 0.2
+sell_threshold = -0.2
+
+[news]
+enabled = true
+weight = 0.2                # share of the live score taken from news sentiment
+veto = -0.5                 # news sentiment at or below this blocks new buys
+
+[backtest]
+years = 3
